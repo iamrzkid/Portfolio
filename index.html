@@ -93,7 +93,7 @@
 
           <div class="divider" style="margin: 16px auto !important"></div>
 
-          <p class="intro">PROGRAMMER &amp; WEB DEVELOPER</p>
+          <p class="intro">PROGRAMMER · WEB DEVELOPER · IT SUPPORT</p>
         </div>
       </section>
 
@@ -136,6 +136,8 @@
           <span>PHP</span>
           <span>MySQL</span>
           <span>Git</span>
+          <span>OS Installation</span>
+          <span>Hardware Maintenance</span>
         </div>
       </section>
 
@@ -182,9 +184,8 @@
         <p>Terbuka untuk kolaborasi, proyek, dan kesempatan baru.</p>
         <a
           class="contact-button"
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=hello@iamrzk.id&su=Kolaborasi%20Project&body=Halo%20Rizky%2C%0A%0ASaya%20tertarik%20untuk%20bekerja%20sama%20dengan%20Anda.%0A%0ANama%3A%20%0APerusahaan%2FOrganisasi%3A%20%0AKeperluan%3A%20%0A%0ATerima%20kasih."
-          target="_blank"
-          rel="noopener noreferrer"
+          id="emailButton"
+          href="mailto:hello@iamrzk.id?subject=Kolaborasi%20Project&body=Halo%20Rizky%2C%0A%0ASaya%20tertarik%20untuk%20bekerja%20sama%20dengan%20Anda.%0A%0ANama%3A%20%0APerusahaan%2FOrganisasi%3A%20%0AKeperluan%3A%20%0A%0ATerima%20kasih."
           >KIRIM EMAIL</a
         >
         <p style="margin-top: 14px; font-size: 12px; color: var(--muted)">
@@ -226,5 +227,19 @@
       INSTALL APLIKASI
     </button>
     <script src="js/script.js"></script>
+    <script>
+      (function () {
+        const emailBtn = document.getElementById("emailButton");
+        if (!emailBtn) return;
+
+        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        if (!isMobile) {
+          emailBtn.href =
+            "https://mail.google.com/mail/?view=cm&fs=1&to=hello@iamrzk.id&su=Kolaborasi%20Project&body=Halo%20Rizky%2C%0A%0ASaya%20tertarik%20untuk%20bekerja%20sama%20dengan%20Anda.%0A%0ANama%3A%20%0APerusahaan%2FOrganisasi%3A%20%0AKeperluan%3A%20%0A%0ATerima%20kasih.";
+          emailBtn.target = "_blank";
+          emailBtn.rel = "noopener noreferrer";
+        }
+      })();
+    </script>
   </body>
 </html>
