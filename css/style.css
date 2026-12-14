@@ -5,7 +5,7 @@
 :root {
   --bg: #020510;
   --white: #e4eaf6;
-  --muted: #4a5880;
+  --muted: #7e8fb8;
   --blue: #4f8ef7;
   --blue-bright: #60a5ff;
   --blue-dim: rgba(79, 142, 247, 0.1);
@@ -65,11 +65,11 @@ a {
 ══════════════════════════ */
 .hero {
   position: relative;
-  min-height: clamp(420px, 76vh, 680px);
+  min-height: 420px;
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  padding: clamp(28px, 5vw, 64px);
+  padding: 28px 24px 16px;
   text-align: center;
   overflow: hidden;
   isolation: isolate;
@@ -171,6 +171,7 @@ a {
     sans-serif;
   font-size: 12px;
   font-weight: 600;
+  line-height: 1.5;
   letter-spacing: 1.2px;
   text-transform: uppercase;
 }
@@ -181,7 +182,7 @@ a {
 .main-links {
   width: min(100% - 40px, 520px);
   margin: 0 auto;
-  padding: 24px 0 36px;
+  padding: 12px 0 36px;
   display: grid;
   grid-template-columns: 1fr;
   gap: 11px;
@@ -343,6 +344,7 @@ a {
   width: min(100%, 280px);
   margin: auto;
 }
+
 /* ══════════════════════════
    FOOTER
 ══════════════════════════ */
@@ -431,7 +433,8 @@ a {
 ══════════════════════════ */
 @media (min-width: 760px) {
   .hero {
-    min-height: min(76vh, 760px);
+    min-height: 460px;
+    padding: 36px 24px 16px;
   }
   .main-links,
   .info-section {
@@ -447,13 +450,13 @@ a {
 
 @media (max-width: 480px) {
   .hero {
-    min-height: 420px;
-    padding: 24px 20px 20px;
+    min-height: 360px;
+    padding: 24px 20px 12px;
   }
   .main-links {
     width: calc(100% - 32px);
     gap: 9px;
-    padding-top: 16px;
+    padding-top: 8px;
   }
   .main-links a {
     min-height: 48px;
